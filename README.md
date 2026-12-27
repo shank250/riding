@@ -1,17 +1,17 @@
 # Riding
 
+See AGENTS.md for rules. Backend and frontends intentionally share no code.
+
 Rental platform (scooties, bikes, cars, homestays) where owners can list their own properties.
 
 ```
 apps/api        NestJS 11 + Drizzle ORM + Neon Postgres (deploy to Render free)
 apps/customer   Expo (iOS / Android / web) – customer app
 apps/admin      Expo (iOS / Android / web) – owner/admin portal
-packages/shared Zod schemas + types shared by all three
 ```
 
 ## Setup
 1. `npm install`
-2. `npm run build:shared`
 3. Connect Neon (writes DATABASE_URL to `.env`): `neon init -y --agent claude-code --org-id org-silent-bird-35296463 --project-id dawn-math-33078237`
 4. Copy `apps/api/.env.example` values (JWT_SECRET etc.) into `.env`; copy `apps/*/.env.example` to `.env` in each Expo app.
 5. `npm run db:generate && npm run db:migrate`

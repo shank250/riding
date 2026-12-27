@@ -1,6 +1,5 @@
 import { z } from 'zod';
 
-/** Who is using the app. `owner` = a property/vehicle owner running their business in the admin portal. */
 export const roles = ['customer', 'owner', 'admin'] as const;
 export type Role = (typeof roles)[number];
 

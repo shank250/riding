@@ -1,7 +1,7 @@
 import { ConflictException, Injectable, UnauthorizedException } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
 import * as bcrypt from 'bcryptjs';
-import type { AuthResponse, AuthUser, LoginInput, RegisterInput, Role } from '@riding/shared';
+import type { AuthResponse, AuthUser, LoginInput, RegisterInput, Role } from './auth.types';
 import { UserRow } from '../db/schema';
 import { UsersService } from '../users/users.service';
 

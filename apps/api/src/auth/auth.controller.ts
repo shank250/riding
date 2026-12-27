@@ -1,5 +1,5 @@
 import { Body, Controller, Get, HttpCode, Post, Req, UseGuards } from '@nestjs/common';
-import { LoginInput, RegisterInput, loginSchema, registerSchema } from '@riding/shared';
+import { LoginInput, RegisterInput, loginSchema, registerSchema } from './auth.types';
 import { AuthGuard, JwtPayload } from './auth.guard';
 import { AuthService } from './auth.service';
 import { ZodPipe } from './zod.pipe';

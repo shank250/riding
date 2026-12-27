@@ -1,4 +1,4 @@
-import type { AuthResponse, AuthUser, LoginInput, RegisterInput } from '@riding/shared';
+import type { AuthResponse, AuthUser, LoginInput, RegisterInput } from './types';
 import { createContext, ReactNode, useContext, useEffect, useMemo, useState } from 'react';
 import { api } from './api';
 import { tokenStorage } from './storage';

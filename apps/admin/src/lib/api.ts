@@ -1,4 +1,4 @@
-import type { AuthResponse, LoginInput, RegisterInput, AuthUser } from '@riding/shared';
+import type { AuthResponse, LoginInput, RegisterInput, AuthUser } from './types';
 
 // Set EXPO_PUBLIC_API_URL in apps/admin/.env (see .env.example).
 const BASE = process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:3000';

@@ -3,7 +3,7 @@ import {
 } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
 import { JwtService } from '@nestjs/jwt';
-import type { Role } from '@riding/shared';
+import type { Role } from './auth.types';
 
 export const ROLES_KEY = 'roles';
 /** Restrict a route to these roles. Routes without @Roles only need a valid token. */

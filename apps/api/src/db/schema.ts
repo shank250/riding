@@ -1,5 +1,5 @@
 import { pgEnum, pgTable, text, timestamp, uuid } from 'drizzle-orm/pg-core';
-import { roles } from '@riding/shared';
+import { roles } from '../auth/auth.types';
 
 export const roleEnum = pgEnum('role', roles);
 
