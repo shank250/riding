@@ -1,0 +1,16 @@
+{
+  "name": "riding",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["packages/*", "apps/*"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build:shared": "npm run build -w @riding/shared",
+    "api": "npm run start:dev -w @riding/api",
+    "customer": "npm run start -w customer",
+    "admin": "npm run start -w admin",
+    "db:generate": "npm run db:generate -w @riding/api",
+    "db:migrate": "npm run db:migrate -w @riding/api",
+    "typecheck": "npm run build:shared && npm run typecheck --workspaces --if-present"
+  }
+}
